@@ -1,20 +1,23 @@
 # The URL the site will be built for
 base_url = "http://www.eberfdias.com"
 
+# The site title, description, and default author; used in feeds by default
+title = "Éber Freitas Dias"
+description = "Designer e programador. Escrevo sobre as coisas que me interessam e meus projetos."
+author = "Éber Freitas Dias"
+
 # Whether to automatically compile all Sass files in the sass directory
 compile_sass = false
 
 # Whether to build a search index to be used later on by a JavaScript library
 build_search_index = false
 
-generate_feed = true
+generate_feeds = true
 
 [markdown]
-# Whether to do syntax highlighting
-# Theme can be customised by setting the `highlight_theme` variable to a theme supported by Zola
-highlight_code = true
 
-highlight_theme = "solarized-light"
+[markdown.highlighting]
+theme = "solarized-light"
 
 [extra]
 # Put all your custom variables here

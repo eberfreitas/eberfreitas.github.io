@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>
-        {% if page.title is defined %}
+        {% if page is defined and page.title %}
         {{ page.title }}
-        {% elif section.title is defined %}
+        {% elif section is defined and section.title %}
         {{ section.title }}
         {% else %}
         Éber Freitas Dias
