@@ -1,0 +1,775 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>Éber Freitas Dias</title>
+    <subtitle>Designer e programador. Escrevo sobre as coisas que me interessam e meus projetos.</subtitle>
+    <link rel="self" type="application/atom+xml" href="http://www.eberfdias.com/atom.xml"/>
+    <link rel="alternate" type="text/html" href="http://www.eberfdias.com"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-11-27T00:00:00+00:00</updated>
+    <id>http://www.eberfdias.com/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Repensando minha presença na web</title>
+        <published>2026-11-27T00:00:00+00:00</published>
+        <updated>2026-11-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Éber Freitas Dias</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="http://www.eberfdias.com/blog/repensando-minha-presenca-na-web/"/>
+        <id>http://www.eberfdias.com/blog/repensando-minha-presenca-na-web/</id>
+        
+        <content type="html" xml:base="http://www.eberfdias.com/blog/repensando-minha-presenca-na-web/">&lt;p&gt;Comecei a fazer sites durante o ensino médio, entre 1999-2002. Na época, era
+comum (pra quem tinha acesso e conhecimento, o que era relativamente raro na
+época) as pessoas criarem seus “sites pessoais” em serviços como
+&lt;a rel=&quot;external&quot; href=&quot;https://pt.wikipedia.org/wiki/Yahoo!_GeoCities&quot;&gt;Geocities&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; href=&quot;https://en.wikipedia.org/wiki/Tripod_(web_hosting)&quot;&gt;Tripod&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; href=&quot;https://en.wikipedia.org/wiki/Angelfire&quot;&gt;AngelFire&lt;/a&gt;…&lt;/p&gt;
+&lt;p&gt;Eram sites simples, de conteúdo estático, com páginas destinadas aos
+interesses do autor, geralmente feitos à mão escrevendo HTML diretamente no
+bloco de notas ou num
+&lt;a rel=&quot;external&quot; href=&quot;https://pt.wikipedia.org/wiki/Microsoft_FrontPage&quot;&gt;frontpage&lt;/a&gt; /
+&lt;a rel=&quot;external&quot; href=&quot;https://pt.wikipedia.org/wiki/Adobe_Dreamweaver&quot;&gt;dreamweaver&lt;/a&gt; da vida.&lt;/p&gt;
+&lt;p&gt;Depois começaram a surgir os blogs. Mais fáceis de serem criados, atualizados,
+etc. A gente acompanhava as atualizações dos nossos blogs favoritos através dos
+feeds &lt;a rel=&quot;external&quot; href=&quot;https://pt.wikipedia.org/wiki/RSS&quot;&gt;RSS&lt;/a&gt; /
+&lt;a rel=&quot;external&quot; href=&quot;https://pt.wikipedia.org/wiki/Atom&quot;&gt;Atom&lt;/a&gt;. Saudades,
+&lt;a rel=&quot;external&quot; href=&quot;https://pt.wikipedia.org/wiki/Google_Reader&quot;&gt;Google Reader&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Quando o Twitter surgiu em 2006, fiquei sem entender o propósito. Para mim, o
+problema que o Twitter solucionava já estava bem resolvido com o que tínhamos
+na época. Resisti um pouco e acabei criando uma conta só em 2007. Apesar de não
+entender o apelo, o Twitter nesse início era muito divertido.&lt;/p&gt;
+&lt;p&gt;Naquela época era difícil entender como uma ideia relativamente simples, junto
+com outras iniciativas parecidas, estava prestes a mudar a internet e a
+sociedade para sempre.&lt;/p&gt;
+&lt;p&gt;Além de termos trocado nossos sites pessoais e blogs pela utilização de
+serviços estrangeiros que fazem de tudo para nos transformar em mercadoria,
+manipular nossas emoções e monopolizar nossa atenção, acredito que o formato
+“rede social” falha mesmo quando encontramos soluções fora das big techs como o
+&lt;a rel=&quot;external&quot; href=&quot;https://pt.wikipedia.org/wiki/Fediverso&quot;&gt;fediverso&lt;/a&gt; ou a
+&lt;a rel=&quot;external&quot; href=&quot;https://en.wikipedia.org/wiki/AT_Protocol&quot;&gt;atmosfera&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;É uma mídia que prioriza conteúdos rasos. Um formato veloz que não nos dá
+tempo de respiro, ponderação e aprofundamento em busca da próxima dose de
+dopamina. Apesar de ter tido experiências positivas, acredito que o saldo das
+redes é negativo.&lt;/p&gt;
+&lt;p&gt;Por ter chegado a esse “diagnóstico” (totalmente pessoal e não científico)
+resolvi eliminar ao máximo minha presença nas redes sociais seja elas quais
+forem. É um processo e ainda não consegui me livrar de todas elas, mas voltar
+a “blogar” é um passo nessa direção.&lt;/p&gt;
+&lt;p&gt;Pretendo postar mais por aqui, escrever com mais profundidade sobre os assuntos
+que me interesso e tentar subverter um pouco a lógica do que está posto pra
+gente enquanto possibilidade de interação pela internet.&lt;/p&gt;
+&lt;p&gt;Com isso espero cultivar, no meu cantinho, uma internet mais calma e profunda.
+Vamos?&lt;/p&gt;
+&lt;p&gt;P.S.: deixei muitos recortes de fora deste post. As coisas não são tão
+simples e o fato de eu sentir que posso abandonar as redes não quer dizer que
+outras pessoas devam ou possam.&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Sobre preguiça, automação, tipos e linguagem funcional</title>
+        <published>2021-08-08T00:00:00+00:00</published>
+        <updated>2021-08-08T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Éber Freitas Dias</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="http://www.eberfdias.com/blog/preguica/"/>
+        <id>http://www.eberfdias.com/blog/preguica/</id>
+        
+        <content type="html" xml:base="http://www.eberfdias.com/blog/preguica/">&lt;p&gt;Existe aquela frase famosa (que dizem ser) do Bill Gates onde ele diz &lt;strong&gt;&quot;Eu escolho o preguiçoso pra fazer o trabalho difícil porque ele vai encontrar um jeito fácil de executá-lo&quot;&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Acho exagerado, mas talvez com um pingo de verdade? O termo &lt;em&gt;preguiçoso&lt;/em&gt; é um meio pesado e poderia ser substituido por &quot;pessoa que otimiza o tempo&quot;.&lt;/p&gt;
+&lt;p&gt;Não tô falando de um workaholic ou maluco da produtividade. Não é isso... É só aquela pessoa que quer usar o seu tempo da maneira mais eficiente naquele instante, seja pra evitar um processo repetitivo ou evitar de se preocupar com o que pode ser cuidado de um jeito mais fácil.&lt;/p&gt;
+&lt;p&gt;Automatizar uma tarefa, torna-lá mais fácil de ser executada, delegar preocupações, parecem ser processos de valorização e enriquecimento do tempo.&lt;/p&gt;
+&lt;p&gt;Elm, por exemplo, é uma linguagem de programação bem restritiva. Ela é fortemente tipada, imutável e com efeitos colaterais controlados. O que ela cobra na hora de desenvolver dentro dessa estrutura rígida, ela devolve ao garantir a &quot;corretividade&quot; do meu programa e a tranquilidade de que não haverá erros em tempo de execução.&lt;/p&gt;
+&lt;p&gt;Quando eu uso Elm, por mais trabalhoso que pareça ser seguir suas regras e limitações, eu estou na verdade escolhendo o caminho da preguiça, afinal o computador pode me auxiliar a escrever um programa mais correto sem sobrecarregar o meu cérebro. Se ele pode fazer este trabalho (através da análise estática por exemplo) então eu não preciso gastar meu tempo nem espaço mental com isso.&lt;/p&gt;
+&lt;p&gt;Elm é um exemplo mas existem outras linguagens como Haskell, Rust, PureScript, etc...&lt;/p&gt;
+&lt;p&gt;Na hora de escolher uma ferramenta você pode valorizar a sua popularidade, expressividade, quem banca seu desenvolvimento, etc. Eu, quando possível, gosto de escolher valorizar meu tempo.&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Pelmodoro - um aplicativo para pomodoro feito em Elm</title>
+        <published>2021-07-25T00:00:00+00:00</published>
+        <updated>2021-07-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Éber Freitas Dias</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="http://www.eberfdias.com/blog/pelmodoro/"/>
+        <id>http://www.eberfdias.com/blog/pelmodoro/</id>
+        
+        <content type="html" xml:base="http://www.eberfdias.com/blog/pelmodoro/">&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://www.pelmodoro.com/&quot;&gt;&lt;strong&gt;Pelmodoro&lt;/strong&gt;&lt;/a&gt; é um aplicativo para te ajudar a aplicar a &lt;em&gt;técnica pomodoro&lt;/em&gt; no seu dia a dia. Se você ainda não conhece, vale a pena ler sobre na &lt;a rel=&quot;external&quot; href=&quot;https://pt.wikipedia.org/wiki/T%C3%A9cnica_pomodoro&quot;&gt;Wikipedia&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/imgs/2021-07-25-pelmodoro/pelmodoro.png&quot; alt=&quot;Pelmodoro&quot; /&gt;
+Já existem diversos aplicativos para pomodoro, dos mais variados tipos e complexidades. Depois de alguma experiência com aplicativos diferentes, eu resolvi tentar fazer o meu próprio e &lt;strong&gt;Pelmodoro&lt;/strong&gt; é o resultado.&lt;/p&gt;
+&lt;p&gt;Além do &lt;em&gt;timer&lt;/em&gt; normal, que existe em todo aplicativo para pomodoro, coloquei alguns outros recursos:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Personalização do número de rounds e dos tempos de cada sessão (trabalho, pausa e pausa longa);&lt;/li&gt;
+&lt;li&gt;Controle sobre como o timer se comporta ao final de cada sessão de trabalho ou pausa;&lt;/li&gt;
+&lt;li&gt;Controle sobre como você quer ser notificado do término de cada sessão;&lt;/li&gt;
+&lt;li&gt;Temas!!! 🎨&lt;/li&gt;
+&lt;li&gt;Integração com o Spotify para tocar alguma playlist à sua escolha durante cada round;&lt;/li&gt;
+&lt;li&gt;Sistema de avaliação dos seus rounds de trabalho;&lt;/li&gt;
+&lt;li&gt;Estatísticas de uso do aplicativo contando o número de horas de trabalho, de descanso, etc;&lt;/li&gt;
+&lt;li&gt;Possibilidade de exportar e importar os seus dados estatísticos;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Além disso &lt;strong&gt;Pelmodoro&lt;/strong&gt; é um &lt;a rel=&quot;external&quot; href=&quot;https://pt.wikipedia.org/wiki/Progressive_web_app&quot;&gt;PWA&lt;/a&gt; &lt;a rel=&quot;external&quot; href=&quot;http://offlinefirst.org/&quot;&gt;off-line first&lt;/a&gt; o que significa que você pode instalá-lo no seu celular ou até mesmo no desktop. Eu tenho o usado como uma aplicação independente usando o suporte a PWAs do Edge.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/imgs/2021-07-25-pelmodoro/themes.png&quot; alt=&quot;Pelmodoro com temas&quot; /&gt;
+&lt;em&gt;Pelmodoro rodando como um PWA no desktop e alguns dos temas que podem ser usados&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;O projeto é totalmente open-source e você pode dar uma olhada no código no &lt;a rel=&quot;external&quot; href=&quot;https://github.com/eberfreitas/pelmodoro&quot;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;por-que-criar-mais-um-aplicativo-para-pomodoro&quot;&gt;Por que criar mais um aplicativo para pomodoro?&lt;/h2&gt;
+&lt;p&gt;Não existe só um motivo, e a resposta poderia ser simplesmente porque eu quis 😁 Mas além da vontade de criar algo, eu queria usar &lt;a rel=&quot;external&quot; href=&quot;https://elm-lang.org/&quot;&gt;&lt;strong&gt;Elm&lt;/strong&gt;&lt;/a&gt;, uma linguagem que tenho usado diariamente pelo último ano e meio, mas que nunca tinha criado algo do zero e totalmente meu.&lt;/p&gt;
+&lt;p&gt;Além disso eu vinha usando o &lt;a rel=&quot;external&quot; href=&quot;https://habitica.com/&quot;&gt;Habitica&lt;/a&gt; (uma espécie de jogo RPG que tenta te ajudar a cumprir seus objetivos) para acompanhar minha produtividade e tarefas do dia a dia, mas sentia que era um tiro de canhão para o que eu precisava. A ideia, principalmente ao desenvolver o sistema de avaliação dos rounds, foi substituir o Habitica integrando os recursos que faziam sentido pra mim num aplicativo para pomodoro.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/imgs/2021-07-25-pelmodoro/calendar.png&quot; alt=&quot;Calendário com estatísticas&quot; /&gt;
+&lt;em&gt;O calendário das estatísticas também serve como gráfico mostrando seus dias mais produtivos, inspirando no gráfico do GitHub&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&quot;fazendo-funcionar&quot;&gt;Fazendo funcionar&lt;/h2&gt;
+&lt;p&gt;A principal ferramenta que usei pra criar a aplicação foi a linguagem &lt;a rel=&quot;external&quot; href=&quot;https://elm-lang.org/&quot;&gt;&lt;strong&gt;Elm&lt;/strong&gt;&lt;/a&gt; e seu ecossistema, que não é muito extenso, mas que oferece muita qualidade e me surpreendeu durante o desenvolvimento.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Elm&lt;/strong&gt; é uma linguagem funcional, fortemente tipada e pura (com efeitos colaterais controlados) voltada para a criação de front-ends e, apesar de não ser uma linguagem extremamente popular, foi tranquilizador ver que muitos dos problemas que eu precisava resolver já haviam sido solucionados.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Para a renderização do timer eu usei SVG e o excelente &lt;a rel=&quot;external&quot; href=&quot;https://package.elm-lang.org/packages/elm/svg/latest/&quot;&gt;pacote oficial&lt;/a&gt; para a criação e manipulação de documentos SVG;&lt;/li&gt;
+&lt;li&gt;Usei o &lt;a rel=&quot;external&quot; href=&quot;https://package.elm-lang.org/packages/elm/svg/latest/&quot;&gt;elm-css&lt;/a&gt; para o CSS, que me permite definir os estilos de maneira tipada e dinâmica;&lt;/li&gt;
+&lt;li&gt;Para a manipulação de datas eu usei o pacote &lt;a rel=&quot;external&quot; href=&quot;https://package.elm-lang.org/packages/justinmimbs/date/latest/&quot;&gt;date&lt;/a&gt;;&lt;/li&gt;
+&lt;li&gt;A criação do calendário na área de estatísticas foi facilmente resolvido com o pacote &lt;a rel=&quot;external&quot; href=&quot;https://package.elm-lang.org/packages/abradley2/elm-calendar/latest/&quot;&gt;calendar&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Para alguns outros recursos, não tive opção a não ser apelar para o JavaScript em si, principalmente na integração com o Spotify. Por sorte o Spotify tem uma &lt;a rel=&quot;external&quot; href=&quot;https://developer.spotify.com/documentation/web-api/&quot;&gt;documentação razoavelmente completa&lt;/a&gt; sobre como utilizar sua API. Depois de um pouco de problemas lutando com o esquema de autorização usando &lt;a rel=&quot;external&quot; href=&quot;https://developer.spotify.com/documentation/general/guides/authorization-guide/#authorization-code-flow-with-proof-key-for-code-exchange-pkce&quot;&gt;PKCE&lt;/a&gt;, implementar a integração foi bem tranquilo.&lt;/p&gt;
+&lt;p&gt;Além disso, para persistir o estado do aplicativo fiz uso tanto do &lt;a rel=&quot;external&quot; href=&quot;https://developer.mozilla.org/pt-BR/docs/Web/API/Window/localStorage&quot;&gt;localStorage&lt;/a&gt; (para as preferências e o estado do timer), quanto do &lt;a rel=&quot;external&quot; href=&quot;https://developer.mozilla.org/pt-BR/docs/Web/API/IndexedDB_API&quot;&gt;IndexedDB&lt;/a&gt; (para salvar as estatísticas de uso). Ao invés de usar a API do IndexedDB diretamente, utilizei a excelente biblioteca &lt;a rel=&quot;external&quot; href=&quot;https://dexie.org/&quot;&gt;Dexie&lt;/a&gt; que abstrai grande parte das complexidades de lidar com IndexedDB.&lt;/p&gt;
+&lt;p&gt;Para executar os sons de notificação usei a lib &lt;a rel=&quot;external&quot; href=&quot;https://howlerjs.com/&quot;&gt;howler.js&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/imgs/2021-07-25-pelmodoro/sentiment.png&quot; alt=&quot;Avaliação dos rounds&quot; /&gt;
+&lt;em&gt;Avalie cada round de trabalho e verifique suas estatísticas&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&quot;tornando-belo&quot;&gt;Tornando belo&lt;/h2&gt;
+&lt;p&gt;Depois de me sentir satisfeito com os recursos implementados e a maneira como tudo estava funcionando, mostrei o trabalho para algumas pessoas que me deram feedbacks muito importantes, principalmente a respeito da estrutura do meu código. Em um período de aproximadamente 2 dias eu reescrevi a estrutura da aplicação refatorando a arquitetura quase que por completo. Ao final eu tinha um PR com a adição de &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/eber_freitas/status/1418434236084797443&quot;&gt;5.934 linhas e a remoção de 3.756&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Em um projeto deste tamanho, escrito totalmente em JavaScript, este seria um PR assustador, mas como ele foi feito com Elm, eu tinha garantias de que o meu código estava correto e compilando normalmente, o que me deu a tranquilidade de fazer o merge do PR sem pensar duas vezes.&lt;/p&gt;
+&lt;p&gt;A estrutura original do código foi sendo construída organicamente conforme os recursos iam sendo desenvolvidos, o que gerou um código funcional mas às vezes mal organizado e usando alguns &lt;em&gt;anti-patterns&lt;/em&gt;. Um exemplo destes anti-patterns foi a separação dos módulos &lt;code&gt;Model&lt;/code&gt;, &lt;code&gt;Msg&lt;/code&gt; e &lt;code&gt;Types&lt;/code&gt;. A ideia em separar estes módulos foi de evitar &lt;a rel=&quot;external&quot; href=&quot;https://github.com/elm/compiler/blob/9d97114702bf6846cab622a2203f60c2d4ebedf2/hints/import-cycles.md&quot;&gt;importações cíclicas&lt;/a&gt;, mas o que ela acabou demonstrando foram falhas na organização do meu código.&lt;/p&gt;
+&lt;p&gt;Usando o código da aplicação &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rtfeldman/elm-spa-example&quot;&gt;Real World&lt;/a&gt;, pude ver como é possível organizar melhor os módulos em partes separadas onde cada uma implementa o seu próprio loop de MVU (model-view-update), mantendo o módulo &lt;code&gt;Main.elm&lt;/code&gt; como um &lt;em&gt;hub&lt;/em&gt; que agrega cada &quot;página&quot; da aplicação.&lt;/p&gt;
+&lt;p&gt;A minha função &lt;code&gt;update&lt;/code&gt; original &lt;a rel=&quot;external&quot; href=&quot;https://github.com/eberfreitas/pelmodoro/blob/6d4a9e16b254d6b27fd2d5c8699657bbcb6b226d/src/Main.elm#L465&quot;&gt;era gigantesca&lt;/a&gt;, mas depois pude separar as mensagens para cada &lt;a rel=&quot;external&quot; href=&quot;https://github.com/eberfreitas/pelmodoro/tree/main/src/Page&quot;&gt;página&lt;/a&gt; mantendo o código mais organizado, contido e fácil de entender.&lt;/p&gt;
+&lt;p&gt;Dá pra falar muita coisa sobre padrões de estrutura de código em Elm mas recomendo a leitura do &lt;a rel=&quot;external&quot; href=&quot;https://sporto.github.io/elm-patterns/&quot;&gt;Elm patterns&lt;/a&gt; para uma visão mais geral dos principais padrões.&lt;/p&gt;
+&lt;p&gt;Além da reestruturação da aplicação, eu acabei implementando algumas decisões mais estilísticas para trazer algum senso de padronização pro código e que eu acho, pessoalmente, que tem seus benefícios:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Evitar exposição de construtores na definição de módulos;&lt;/li&gt;
+&lt;li&gt;Evitar expor tipos e funções na importação de módulos;&lt;/li&gt;
+&lt;li&gt;Quando fizer alias na importação de um módulo, utilizar o mesmo nome do módulo em si, simulando o comportamento do &lt;code&gt;alias&lt;/code&gt; em Elixir. Ex.: &lt;code&gt;Html.Attributes as Attributes&lt;/code&gt;;&lt;/li&gt;
+&lt;li&gt;No caso de colisão de nomes optar por a) não usar alias algum ou b) aglomerar os nomes dos módulos. Ex.: &lt;code&gt;Svg.Attributes as SvgAttributes&lt;/code&gt;;&lt;/li&gt;
+&lt;li&gt;Prefixar funções de view com &lt;code&gt;view&lt;/code&gt; 👀&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Na maioria dos casos estas decisões foram tomadas pra tornar o código mais explícito, deixando claro de onde estão vindo as funções e tipos que estão sendo utilizados e quais são os seus efeitos.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/imgs/2021-07-25-pelmodoro/hourly.png&quot; alt=&quot;Horas mais produtivas&quot; /&gt;
+&lt;em&gt;Estatísticas mensais, incluindo seus horários de trabalho mais produtivos&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&quot;pensamentos-finais&quot;&gt;Pensamentos finais&lt;/h2&gt;
+&lt;p&gt;Apesar da refatoração grande que fiz, sei que a estrutura ainda poderia melhorar em vários lugares, mas eu quero dar este projeto como finalizado. Eu sinto que software é algo que nunca está realmente pronto, tirando algumas jóias raras, mas eu preciso parar de colocar tanto tempo neste projeto que já funciona muito bem e supre as minhas necessidades e me afundar em algum outro projeto paralelo que vai consumir todo meu tempo livre 🤡&lt;/p&gt;
+&lt;p&gt;No geral eu estou muito satisfeito com o resultado final e tenho usado o aplicativo diariamente. Com sorte, o aplicativo também será útil para outras pessoas e se este for o seu caso eu vou ficar extremamente feliz se você me contar depois 😊&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Blog novo de novo</title>
+        <published>2021-01-18T00:00:00+00:00</published>
+        <updated>2021-01-18T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Éber Freitas Dias</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="http://www.eberfdias.com/blog/blog-novo-de-novo/"/>
+        <id>http://www.eberfdias.com/blog/blog-novo-de-novo/</id>
+        
+        <content type="html" xml:base="http://www.eberfdias.com/blog/blog-novo-de-novo/">&lt;p&gt;Acho que a última vez que tive um blog neste domínio foi em 2013! Praticamente 8 anos. Poisé...&lt;/p&gt;
+&lt;p&gt;A algum tempo venho escrevendo alguns posts mais técnicos no meu perfil no &lt;a rel=&quot;external&quot; href=&quot;https://dev.to/eberfreitas&quot;&gt;DEV&lt;/a&gt; numa frequência de mais ou menos um post por ano (uau), e achei que seria legal trazer estes posts para meu próprio espaço, bem como resgatar alguns textos antigos.&lt;/p&gt;
+&lt;p&gt;Aqui você vai encontrar alguns posts desde 2007. Nem tudo está listado mas os posts mais desatualizados ou constragedores você encontra direto no &lt;a rel=&quot;external&quot; href=&quot;https://github.com/eberfreitas/eberfreitas.github.io&quot;&gt;repositório&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Pra esta versão do blog eu tentei usar ferramentas fáceis e simples, e espero que o resultado no geral seja agradável.&lt;/p&gt;
+&lt;p&gt;Pro sistema de blog em si estou usando o excelente &lt;a rel=&quot;external&quot; href=&quot;https://www.getzola.org/&quot;&gt;Zola&lt;/a&gt;, um gerador de sites estáticos escrito em Rust.&lt;/p&gt;
+&lt;p&gt;E pra economizar tempo e cérebro no front, eu estou usando o prático &lt;a rel=&quot;external&quot; href=&quot;https://oxal.org/projects/sakura/&quot;&gt;sakura&lt;/a&gt; para dar estilos ao meu HTML mesmo sem o uso de classes. Não é nada revolucionário mas também não fica feio.&lt;/p&gt;
+&lt;p&gt;Eu espero escrever aqui com mais frequência agora e já tenho na manga alguns posts bacanas que pretendo escrever em breve. Enquanto isso dá pra ler a meia dúzia de posts antigos que eu coloquei por aqui.&lt;/p&gt;
+&lt;p&gt;Até breve!&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Elm no servidor (ou em qualquer lugar) com promises</title>
+        <published>2021-01-04T00:00:00+00:00</published>
+        <updated>2021-01-04T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Éber Freitas Dias</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="http://www.eberfdias.com/blog/elm-no-servidor-ou-em-qualquer-lugar-com-promises/"/>
+        <id>http://www.eberfdias.com/blog/elm-no-servidor-ou-em-qualquer-lugar-com-promises/</id>
+        
+        <content type="html" xml:base="http://www.eberfdias.com/blog/elm-no-servidor-ou-em-qualquer-lugar-com-promises/">&lt;p&gt;Elm foi criado pra rodar no browser, mas sempre rola de alguém perguntar como rodar Elm no servidor.&lt;/p&gt;
+&lt;p&gt;No meu trabalho atual, a gente precisava sincronizar diversos clientes e persistir o estado compartilhado entre eles em um só lugar, então pensamos que seria uma boa ideia se o servidor agisse como mais um cliente que pudesse persistir este estado em um local centralizado.&lt;/p&gt;
+&lt;p&gt;Pra isso a gente criou um servidor com Node/Express que era uma grande gambiarra.&lt;/p&gt;
+&lt;p&gt;Num ambiente de servidor, na maioria das vezes você vai ter um request/pedido e uma response/resposta amarrados. Você pede algo e recebe o que pediu ou um erro. Não importa, pra cada request existe uma resposta.&lt;/p&gt;
+&lt;p&gt;Mas Elm não funciona assim se você precisa falar com o mundo externo. Sim, você pode usar &lt;a rel=&quot;external&quot; href=&quot;https://guide.elm-lang.org/interop/ports.html&quot;&gt;ports&lt;/a&gt; pra comunicação externa, mas ports usam o actor model de passagem de mensagens. Então ao invés de um request/response como você teria em um servidor, você só pode enviar e receber mensagens. Pode parecer a mesma coisa mas não é. Você pode receber uma mensagem sem nunca ter requisitado uma em primeiro lugar. Ou enviar uma mensagem sem a necessidade de esperar outra de volta. Você pode mandar uma mensagem e receber inúmeras outras de uma só vez. Não existe ligação entre as mensagens enviadas e recebidas, e este é um fator que torna Elm impróprio para a criação de servidores onde o request/response são sempre amarrados.&lt;/p&gt;
+&lt;p&gt;Depois de procurar por soluções melhores eu encontrei &lt;a rel=&quot;external&quot; href=&quot;https://discourse.elm-lang.org/t/imitating-synchronicity-with-ports/1930&quot;&gt;este post&lt;/a&gt; nos fóruns onde o usuário &lt;a rel=&quot;external&quot; href=&quot;https://discourse.elm-lang.org/u/joakin&quot;&gt;joakin&lt;/a&gt; fez uma sugestão engenhosa: basta enviar o objeto de &lt;strong&gt;response&lt;/strong&gt; do lado do JavaScript através do port e mandá-lo de volta com a resposta de qualquer coisa que tenha sido requisitada. Aí é só usar este objeto para enviar a resposta apropriada para o client correto e pronto. Você pode ver um exemplo dessa abordagem &lt;a rel=&quot;external&quot; href=&quot;https://github.com/joakin/node-elm-server&quot;&gt;neste repositório exemplo&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Ta aí uma coisa que eu não sabia: você pode enviar qualquer valor JavaScript como um &lt;a rel=&quot;external&quot; href=&quot;https://package.elm-lang.org/packages/elm/json/latest/Json-Decode#Value&quot;&gt;&lt;code&gt;Json.Decode.Value&lt;/code&gt;&lt;/a&gt; pro Elm, até mesmo funções. Claro que não será possível fazer muita coisa com elas dentro do Elm mas, neste caso, ajuda a amarrar uma chamada de função à mensagem que retornaremos.&lt;/p&gt;
+&lt;p&gt;A ideia é ótima e nos ajudou a amarrar o fluxo de request/response. Mas como poderíamos testar esta integração? Era mais fácil pular toda a parte do servidor e focar na interoperação entre Elm e Node diretamente. Ou pior, e se o software que estivéssemos escrevendo não fosse um servidor Express mas qualquer outra coisa? Foi aí que meu chefe e colega de trabalho &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/nateabele&quot;&gt;Nate&lt;/a&gt; sugeriu que usássemos promises. Ao invés de enviar o objeto de response do Express pro Elm, podemos enviar a função de resolve de uma promise!&lt;/p&gt;
+&lt;p&gt;Eu fiz um fork do repositório exemplo com estas alterações. Você pode checar &lt;a rel=&quot;external&quot; href=&quot;https://github.com/eberfreitas/node-elm-server&quot;&gt;aqui&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Do &lt;a rel=&quot;external&quot; href=&quot;https://github.com/eberfreitas/node-elm-server/blob/master/src/Server.elm&quot;&gt;lado do Elm&lt;/a&gt;, nada de significativo mudou. Eu fiz apenas umas alterações nos nomes das coisas pra melhor refletir a nova natureza da interoperação com com o código JavaScript. Mas além disso, não precisamos fazer outras alterações já que, tanto o objeto response do Express quanto a função resolve da promise são apenas &lt;code&gt;Json.Decode.Value&lt;/code&gt;s pro Elm.&lt;/p&gt;
+&lt;p&gt;A mágica real acontece no &lt;a rel=&quot;external&quot; href=&quot;https://github.com/eberfreitas/node-elm-server/blob/master/index.js&quot;&gt;código JavaScript&lt;/a&gt;. O código ficou um pouco mais complexo mas conseguimos desacoplar o código Elm e os ports do Express, tornando possível usar esta abordagem em praticamente qualquer lugar. Aqui esta a parte que faz tudo funcionar:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;javascript&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;http&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;  .&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;createServer&lt;/span&gt;&lt;span&gt;((request, res)&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; =&amp;gt;&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;    new Promise&lt;/span&gt;&lt;span&gt;(resolve&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; =&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; app&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;ports&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;onRequest&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;send&lt;/span&gt;&lt;span&gt;({&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; request&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; resolve&lt;/span&gt;&lt;span&gt; }))&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;      .&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;then&lt;/span&gt;&lt;span&gt;(({ status, response })&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; =&amp;gt;&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;        res&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;statusCode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; status&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;        res&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;end&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;response&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;      });&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;  })&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;  .&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;listen&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span style=&quot;color: #D33682;&quot;&gt;3000&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;app&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;ports&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;resolve&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;subscribe&lt;/span&gt;&lt;span&gt;(([{ resolve }, status, response])&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; =&amp;gt;&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;  resolve&lt;/span&gt;&lt;span&gt;({&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; status&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; response&lt;/span&gt;&lt;span&gt; });&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;});&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Sendo assim, é possível usar Elm no servidor, e eu diria que é possível usar esta abordagem em qualquer lugar onde você precise de uma integração com request/response amarradas e Node esteja disponível. &lt;strong&gt;Mas é útil?&lt;/strong&gt; No nosso caso, onde queríamos reutilizar a maior parte do código de nosso client no server foi uma vitória total, mas eu pensaria duas vezes antes de construir um servidor completo com Elm, já que ele não oferece as ferramentas necessárias pra permitir uma experiência de desenvolvimento satisfatória, embora seja possível.&lt;/p&gt;
+&lt;p&gt;Talvez &lt;a rel=&quot;external&quot; href=&quot;https://youtu.be/ZnYa99QoznE?t=4755&quot;&gt;Roc&lt;/a&gt; seja a linguagem apropriada para estes casos. Mal posso esperar!&lt;/p&gt;
+&lt;p&gt;E então, o que achou desta abordagem? Você já teve que fazer algo similar ou totalmente diferente pra resolver o mesmo problema?&lt;/p&gt;
+&lt;p&gt;Obrigado por ler!&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Comparando Elm a Ember Octane e React</title>
+        <published>2020-05-12T00:00:00+00:00</published>
+        <updated>2020-05-12T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Éber Freitas Dias</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="http://www.eberfdias.com/blog/comparando-elm-a-ember-octane-e-react/"/>
+        <id>http://www.eberfdias.com/blog/comparando-elm-a-ember-octane-e-react/</id>
+        
+        <content type="html" xml:base="http://www.eberfdias.com/blog/comparando-elm-a-ember-octane-e-react/">&lt;p&gt;Hoje me deparei com o artigo &quot;&lt;a rel=&quot;external&quot; href=&quot;https://www.pzuraq.com/comparing-ember-octane-and-react/&quot;&gt;Comparing Ember Octane and React&lt;/a&gt;&quot; no Hacker News.&lt;/p&gt;
+&lt;p&gt;Ele tenta demonstrar como uma mesma aplicação pode ser construída tanto com React quanto Ember, detalhando suas implementações e chegando a algumas conclusões a partir disto. A aplicação é um simples sistema de busca do Hacker News que você pode testar aqui:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://codesandbox.io/s/github/the-road-to-learn-react/hacker-stories/tree/hs/Async-Await-in-React&quot;&gt;React&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://glitch.com/~comparing-ember-octane-and-react&quot;&gt;Ember&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Ao final do artigo, o autor (&lt;a rel=&quot;external&quot; href=&quot;https://www.pzuraq.com/author/pzuraq/&quot;&gt;Chris Garrett&lt;/a&gt;, que é um membro do core team do Ember) escreve:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Escrevendo este post, eu sinto que pude experimentar React com hooks de forma muito mais profunda que nas minhas pesquisas anteriores, e eu gostei muito do que aprendi. É um modelo de programação interessante, e enquanto não esteja totalmente convencido ainda (pessoalmente eu acho que prefiro algo mais parecido com &lt;strong&gt;Elm&lt;/strong&gt;), posso ver claramente porque as pessoas gostam dele e quais são suas vantagens.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Isso me fez pensar: como seria a versão Elm da mesma aplicação? Então eu tentei contruí-la! Você pode ver o resultado final &lt;a rel=&quot;external&quot; href=&quot;https://ellie-app.com/8Rn7dL9RKyWa1&quot;&gt;aqui&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Como no post original, vamos dar uma olhada mais profunda no que está acontecendo.&lt;/p&gt;
+&lt;h1 id=&quot;getting-started&quot;&gt;Getting started&lt;/h1&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;elm&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;port module&lt;/span&gt;&lt;span&gt; Main&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; exposing&lt;/span&gt;&lt;span&gt; (&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;main&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;import&lt;/span&gt;&lt;span&gt; Browser&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;import&lt;/span&gt;&lt;span&gt; Browser&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;Dom&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; as&lt;/span&gt;&lt;span&gt; Dom&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;import&lt;/span&gt;&lt;span&gt; Html&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; exposing&lt;/span&gt;&lt;span&gt; (&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;Html&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; a&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; button&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; div&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; h1&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; hr&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; input&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; label&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; p&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; span&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; strong&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; text&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;import&lt;/span&gt;&lt;span&gt; Html&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;Attributes&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; exposing&lt;/span&gt;&lt;span&gt; (&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;disabled&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; for&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; href&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; id&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; type_&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; value&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;import&lt;/span&gt;&lt;span&gt; Html&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;Events&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; exposing&lt;/span&gt;&lt;span&gt; (&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;onClick&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; onInput&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;import&lt;/span&gt;&lt;span&gt; Http&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;import&lt;/span&gt;&lt;span&gt; Json&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; as&lt;/span&gt;&lt;span&gt; Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; exposing&lt;/span&gt;&lt;span&gt; (&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;Decoder&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;import&lt;/span&gt;&lt;span&gt; Task&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;port &lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;sendQuery&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; String&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Cmd&lt;/span&gt;&lt;span&gt; msg&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;É assim que a maioria das aplicações Elm (e arquivos) começam. Você define o nome do módulo do arquivo e explicitamente declara o que quer expor e importar de outros módulos. Elm tem seu próprio package manager e quando você cria um novo projeto, ele irá instalar alguns pacotes básicos. Nós tivemos que instalar alguns pacotes extras como &lt;code&gt;elm/json&lt;/code&gt; e &lt;code&gt;elm/http&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Uma coisa importante do nosso módulo é que ele começa com o texto &lt;code&gt;port module&lt;/code&gt;. Caso você nunca tenha ouvido falar de Elm, ela é uma linguagem funcional totalmente pura que não pode ter efeitos colaterais. Isso significa que não podemos, por exemplo, definir coisas no nosso &lt;code&gt;localStorage&lt;/code&gt; a partir do código Elm. É aí que ports entram, mas vamos falar mais sobre isso depois. No final desta seção declaramos um port chamado &lt;code&gt;sendQuery&lt;/code&gt; que usaremos mais à frente.&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;elm&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;type alias &lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;Story&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    { id&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; String&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    , title&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; String&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    , author&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; String&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    , url&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; String&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    , comments&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Int&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    , points&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Int&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    }&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;type alias &lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;Model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    { input&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; String&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    , lastSearch&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; String&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    , stories&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Stories&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    }&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;type &lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;Stories&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;    =&lt;/span&gt;&lt;span&gt; Loading&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;    |&lt;/span&gt;&lt;span&gt; Error&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;    |&lt;/span&gt;&lt;span&gt; Stories (&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;List Story&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;type &lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;Msg&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;    =&lt;/span&gt;&lt;span&gt; NoOp&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;    |&lt;/span&gt;&lt;span&gt; GotInput&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; String&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;    |&lt;/span&gt;&lt;span&gt; Search&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;    |&lt;/span&gt;&lt;span&gt; Dismiss&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; String&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;    |&lt;/span&gt;&lt;span&gt; GotResults (&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;Result&lt;/span&gt;&lt;span&gt; Http&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;Error Stories&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Aqui temos as definições dos nossos tipos. Elm é uma linguagem forte e estaticamente tipada. Isso significa que podemos criar nossos próprios tipos para modelar nossa aplicação. Promeiro temos dois tipos alias: &lt;code&gt;Story&lt;/code&gt; e &lt;code&gt;Model&lt;/code&gt;. Um tipo alias é um tipo que dá um apelido a uma estrutura já conhecida. Desta forma podemos depender do compilador pra nos ajudar a escrever códigos corretos o tempo todo.&lt;/p&gt;
+&lt;p&gt;Depois temos dois tipos customizados: &lt;code&gt;Stories&lt;/code&gt; e &lt;code&gt;Msg&lt;/code&gt;. Estes tipos irão nos ajudar entender melhor o estado da nossa aplicação e o que devemos fazer a seu respeito.&lt;/p&gt;
+&lt;h1 id=&quot;a-tea&quot;&gt;A TEA&lt;/h1&gt;
+&lt;p&gt;A TEA (ou The Elm Architecture) é uma forma de descrever como a maioria das aplicações Elm funcionam e como os dados fluem através de nosso código. Ela consiste em alguns conceitos básicos:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Temos um estado global;&lt;/li&gt;
+&lt;li&gt;Este estado é renderizado usando alguma função &lt;code&gt;view&lt;/code&gt;;&lt;/li&gt;
+&lt;li&gt;A &lt;code&gt;view&lt;/code&gt; pode enviar mensagens de algum tipo para a função &lt;code&gt;update&lt;/code&gt; (imagine um clique de botão ou o envio de um formulário);&lt;/li&gt;
+&lt;li&gt;Por fim, o &lt;code&gt;update&lt;/code&gt; muta o estado que então é renderizado novamente pela &lt;code&gt;view&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;E é isso! Então vamos construir estas funções:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;elm&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;update&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Msg&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;span&gt; (&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Model&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Cmd Msg&lt;/span&gt;&lt;span&gt; )&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;update&lt;/span&gt;&lt;span&gt; msg model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;    case &lt;/span&gt;&lt;span&gt;msg&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; of&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        NoOp&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;            ( model, Cmd&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;none )&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        GotInput i&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;            ( { model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; |&lt;/span&gt;&lt;span&gt; input&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; i }, Cmd&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;none )&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        Search&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;            if &lt;/span&gt;&lt;span&gt;model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;input&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; /=&lt;/span&gt;&lt;span&gt; model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;lastSearch&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; then&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                ( { model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; |&lt;/span&gt;&lt;span&gt; lastSearch&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;input, stories&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; Loading }&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                , Cmd&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;batch&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                    [ request model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;input&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                    , sendQuery model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;input&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                    , focusSearch&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                    ]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                )&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;            else&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                ( model, Cmd&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;none )&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        Dismiss id_&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;            let&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                stories_&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;                    case &lt;/span&gt;&lt;span&gt;model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;stories&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; of&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                        Stories s&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                            Stories (List&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;filter (&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;id&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; &amp;gt;&amp;gt;&lt;/span&gt;&lt;span&gt; (&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;/=&lt;/span&gt;&lt;span&gt;) id_) s)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;                        _ -&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                            model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;stories&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;            in&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;            ( { model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; |&lt;/span&gt;&lt;span&gt; stories&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; stories_ }, Cmd&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;none )&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        GotResults res&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;            case &lt;/span&gt;&lt;span&gt;res&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; of&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                Err e&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;                    let&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;                        _ =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #DC322F;&quot;&gt;                            Debug&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;log&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;error&amp;quot;&lt;/span&gt;&lt;span&gt; e&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;                    in&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                    ( { model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; |&lt;/span&gt;&lt;span&gt; stories&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; Error }, Cmd&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;none )&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                Ok s&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                    ( { model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; |&lt;/span&gt;&lt;span&gt; stories&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; s }, Cmd&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;none )&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;view&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Html Msg&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;view&lt;/span&gt;&lt;span&gt; model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    div []&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; &amp;lt;|&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        h1 [] [ text&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;My Hacker Stories&amp;quot;&lt;/span&gt;&lt;span&gt; ]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;            ::&lt;/span&gt;&lt;span&gt; searchForm model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;input&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;            ++&lt;/span&gt;&lt;span&gt; stories model&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;stories&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;searchForm&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; String&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; List&lt;/span&gt;&lt;span&gt; (&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;Html Msg&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;searchForm&lt;/span&gt;&lt;span&gt; input_&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    [ label [ for&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;search&amp;quot;&lt;/span&gt;&lt;span&gt; ] [ strong [] [ text&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;Search:&amp;quot;&lt;/span&gt;&lt;span&gt; ] ]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    , input [ id&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;search&amp;quot;&lt;/span&gt;&lt;span&gt;, value input_, onInput GotInput, type_&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;text&amp;quot;&lt;/span&gt;&lt;span&gt; ] []&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    , button [ disabled (input_&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; ==&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;&amp;quot;&lt;/span&gt;&lt;span&gt;), onClick Search ] [ text&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;Submit&amp;quot;&lt;/span&gt;&lt;span&gt; ]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    , hr [] []&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    ]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;stories&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Stories&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; List&lt;/span&gt;&lt;span&gt; (&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;Html Msg&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;stories&lt;/span&gt;&lt;span&gt; stories_&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;    case &lt;/span&gt;&lt;span&gt;stories_&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; of&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        Loading&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;            [ p [] [ text&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;Loading ...&amp;quot;&lt;/span&gt;&lt;span&gt; ] ]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        Error&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;            [ p [] [ text&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;Something went wrong ...&amp;quot;&lt;/span&gt;&lt;span&gt; ] ]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        Stories []&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;            [ p [] [ text&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;No results.&amp;quot;&lt;/span&gt;&lt;span&gt; ] ]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        Stories list&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;            List&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;map storyItem list&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;storyItem&lt;/span&gt;&lt;span&gt; i&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    div []&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        [ span [] [ a [ href i&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;url ] [ text i&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;title ] ]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        , text&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot; &amp;quot;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        , span [] [ text i&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;author ]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        , text&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot; &amp;quot;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        , span [] [ text (String&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;fromInt i&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;comments) ]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        , text&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot; &amp;quot;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        , span [] [ text (String&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;fromInt i&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;points) ]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        , text&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot; &amp;quot;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        , span [] [ button [ onClick (Dismiss i&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;id) ] [ text&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;Dismiss&amp;quot;&lt;/span&gt;&lt;span&gt; ] ]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        ]&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Aqui temos uma função &lt;code&gt;update&lt;/code&gt; que irá receber nosso model (estado) e mensagem. Lembra dos nossos tipos &lt;code&gt;Model&lt;/code&gt; e &lt;code&gt;Msg&lt;/code&gt;? Vamos usá-los aqui. Precisamos checar qual &lt;code&gt;Msg&lt;/code&gt; estamos recebendo para realizar as mudanças apropriadas ao &lt;code&gt;Model&lt;/code&gt;. E se você estiver prestando atenção vai ver que nós não retornamos apenas o &lt;code&gt;Model&lt;/code&gt;, mas também um &lt;code&gt;Cmd msg&lt;/code&gt; (comando). Lembra quando eu disse que Elm não tem efeitos colaterais? Pra resolver este problema temos comandos, que são um tipo especial que entregamos pro runtime do Elm resolver pra gente. Pode ser, por exemplo, uma requisição HTTP como a que estamos fazendo quando &lt;code&gt;Msg&lt;/code&gt; é &lt;code&gt;Seach&lt;/code&gt;. Mais sobre isso depois...&lt;/p&gt;
+&lt;p&gt;Depois disso, temos algumas funções especiais que irão retornar o tipo &lt;code&gt;Html&lt;/code&gt;. Elas não retornam HTML em si, mas é assim que implementamos templates e componentes com Elm. Usando apenas funções! O runtime do Elm vai se encarregar de renderizar o HTML correto a partir delas.&lt;/p&gt;
+&lt;p&gt;Agora vamos juntar tudo:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;elm&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;main&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Program String Model Msg&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;main&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    Browser&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;element&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        { init&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;            \&lt;/span&gt;&lt;span&gt;query&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                ( { input&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; query, lastSearch&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; query, stories&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; Loading }&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                , Cmd&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;batch [ request query, focusSearch ]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;                )&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        , view&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; view&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        , update&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; update&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        , subscriptions&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; always Sub&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;none&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        }&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;A função &lt;code&gt;main&lt;/code&gt; é o ponto de entrada da nossa aplicação. É a função que o runtime do Elm vai olhar assim que tudo for inicializado. Aqui estamos dizendo explicitamente quais funções nossa aplicação deve usar pra cada passo da TEA. a chave &lt;code&gt;init&lt;/code&gt; é uma função que deve retornar nosso model (estado) inicial. As chaves &lt;code&gt;view&lt;/code&gt; e &lt;code&gt;update&lt;/code&gt; não precisam de maiores explicações. Por fim, temos a &lt;code&gt;subscriptions&lt;/code&gt; que não vamos usar mas que se você estiver curioso pode dar uma olhada no &lt;a rel=&quot;external&quot; href=&quot;https://guide.elm-lang.org/&quot;&gt;elm guide&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&quot;o-que-ficou-faltando&quot;&gt;O que ficou faltando&lt;/h1&gt;
+&lt;p&gt;Por fim temos algumas funções extras que irão tornar a interação com nossa aplicação mais dinâmica:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;elm&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;focusSearch&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Cmd Msg&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;focusSearch&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    Task&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;attempt (&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;\_ -&amp;gt;&lt;/span&gt;&lt;span&gt; NoOp) (Dom&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;focus&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;search&amp;quot;&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;request&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; String&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; -&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Cmd Msg&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;request&lt;/span&gt;&lt;span&gt; query&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    Http&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;get&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        { url&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;https://hn.algolia.com/api/v1/search?query=&amp;quot;&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; ++&lt;/span&gt;&lt;span&gt; query&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        , expect&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; Http&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;expectJson GotResults resultsDecoder&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        }&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;resultsDecoder&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Decoder Stories&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;resultsDecoder&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;field&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;hits&amp;quot;&lt;/span&gt;&lt;span&gt; (Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;list storyDecoder)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;        |&amp;gt;&lt;/span&gt;&lt;span&gt; Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;andThen (Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;succeed&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; &amp;lt;&amp;lt;&lt;/span&gt;&lt;span&gt; Stories)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;storyDecoder&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; :&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; Decoder Story&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;storyDecoder&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;map6 Story&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        (Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;field&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;objectID&amp;quot;&lt;/span&gt;&lt;span&gt; Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;string)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        (Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;field&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;title&amp;quot;&lt;/span&gt;&lt;span&gt; Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;string)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        (Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;field&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;author&amp;quot;&lt;/span&gt;&lt;span&gt; Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;string)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        (Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;field&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;url&amp;quot;&lt;/span&gt;&lt;span&gt; Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;string)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        (Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;field&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;num_comments&amp;quot;&lt;/span&gt;&lt;span&gt; Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;int)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;        (Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;field&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;points&amp;quot;&lt;/span&gt;&lt;span&gt; Decode&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;.&lt;/span&gt;&lt;span&gt;int)&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;A função &lt;code&gt;focusSearch&lt;/code&gt; é apenas um helper que retorna um comando para informar o runtime do Elm para focar em um elemento com uma &lt;code&gt;id&lt;/code&gt; específica e é isso. Eu copiei esta função inteira do elm guide.&lt;/p&gt;
+&lt;p&gt;A função realmente importante vem em seguida: &lt;code&gt;request&lt;/code&gt;. Ela recebe uma query string e cria um comando que irá rodar uma requisição HTTP. É aqui que Elm brilha pra mim. Após fazer a requisição o runtime irá mandar uma nova mensagem pra nossa aplicação com os dados usando a mensagem &lt;code&gt;GotResults&lt;/code&gt;, esperando um JSON que possa ser decodificado com sucesso pela função &lt;code&gt;resultsDecoder&lt;/code&gt;. Veja, tudo em Elm é tipado então não podemos simplesmente receber qualquer tipo de dado do servidor. Como o compilador saberia com quais tipos estamos lidando? É por isso que temos que decodificar o JSON que recebemos, fazendo-o encaixar em algum tipo específico. No nosso caso, precisamos que o nosso JSON retorne um tipo &lt;code&gt;Stories&lt;/code&gt; válido.&lt;/p&gt;
+&lt;p&gt;Se você der uma olhada na forma como lidamos com a mensagem &lt;code&gt;GotResults&lt;/code&gt; na nossa função &lt;code&gt;update&lt;/code&gt;, vai ver que o dado que temos de volta pode ser &lt;code&gt;Ok ...&lt;/code&gt; ou &lt;code&gt;Err ...&lt;/code&gt;. Um &lt;code&gt;Err&lt;/code&gt; pode ocorrer se a requisição HTTP falhar ou se a decodificação falhar.&lt;/p&gt;
+&lt;h1 id=&quot;ainda-precisamos-de-js&quot;&gt;Ainda precisamos de JS...&lt;/h1&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;html&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;html&lt;/span&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;head&lt;/span&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;  &amp;lt;&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;style&lt;/span&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #93A1A1;font-style: italic;&quot;&gt;    /* you can style your program here */&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;  &amp;lt;/&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;style&lt;/span&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;lt;/&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;head&lt;/span&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;body&lt;/span&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;  &amp;lt;&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;main&lt;/span&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;gt;&amp;lt;/&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;main&lt;/span&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;  &amp;lt;&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;script&lt;/span&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;    var&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; app&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; Elm&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;Main&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;init&lt;/span&gt;&lt;span&gt;({&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;      node:&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; document&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;querySelector&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt;&amp;#39;main&amp;#39;&lt;/span&gt;&lt;span&gt;),&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;      flags:&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; localStorage&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;getItem&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt;&amp;#39;searchTerm&amp;#39;&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; ||&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;#39;Elm&amp;#39;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    });&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;    app&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;ports&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;sendQuery&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;subscribe&lt;/span&gt;&lt;span&gt;(query&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; =&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; localStorage&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;setItem&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt;&amp;#39;searchTerm&amp;#39;&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; query&lt;/span&gt;&lt;span&gt;));&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;  &amp;lt;/&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;script&lt;/span&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;lt;/&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;body&lt;/span&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;lt;/&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;html&lt;/span&gt;&lt;span style=&quot;color: #93A1A1;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;A parte importante do nosso HTML/JS é onde inicializamos a app. Na chamada à função &lt;code&gt;init&lt;/code&gt; nós passamos o valor atualmente guardado no nosso &lt;code&gt;localStorage&lt;/code&gt;. Dê uma olhada na função &lt;code&gt;init&lt;/code&gt; do lado do Elm para ver como lidamos com isto.&lt;/p&gt;
+&lt;p&gt;Depois, usamos o port &lt;code&gt;sendQuery&lt;/code&gt; para salvar o termo de busca toda vez que uma nova busca ocorrer. Olhe em como lidamos com a mensagem &lt;code&gt;Search&lt;/code&gt; na função &lt;code&gt;update&lt;/code&gt; para ver o uso do port &lt;code&gt;sendQuery&lt;/code&gt; que definimos no início de nosso módulo.&lt;/p&gt;
+&lt;h1 id=&quot;aprendizados&quot;&gt;Aprendizados&lt;/h1&gt;
+&lt;p&gt;Eu não tenho nenhuma experiência real com React ou Ember então esta seção não será tão bem elaborada ou profunda quanto no artigo original. Mas vamos dar uma olhada em como Elm resolve alguns dos nosso problemas de maneira simples e eficientes.&lt;/p&gt;
+&lt;h2 id=&quot;custom-types-sao-incriveis&quot;&gt;Custom types são incríveis&lt;/h2&gt;
+&lt;p&gt;Na função &lt;code&gt;storiesReducer&lt;/code&gt; da implementação em React temos algo parecido com o que a nossa função &lt;code&gt;update&lt;/code&gt; faz. O problema é que ele usa strings puras como chaves para as possíveis ações a serem executadas. Isso é ok até você precisar de mais mensagens/ações.&lt;/p&gt;
+&lt;p&gt;Pelo fato de estarmos usando um custom type como nossas mensagens (a gente poderia usar strings mas elas não seriam muito úteis), precisamos lidar com todas as possibilidades de mensagens que existem dentro deste tipo. Se precisarmos de mais mensagens, basta adicioná-las ao tipo &lt;code&gt;Msg&lt;/code&gt; e o compilador vai educadamente nos avisar de todos os lugares onde precisamos lidar com esta nova mensagem se esquecermos de algo.&lt;/p&gt;
+&lt;h2 id=&quot;custom-types-sao-incriveis2&quot;&gt;Custom types são incríveis²&lt;/h2&gt;
+&lt;p&gt;Tanto na implementação React quanto Ember você vê que o &quot;model&quot; tem algumas flags como &lt;code&gt;isLoading&lt;/code&gt; ou &lt;code&gt;isError&lt;/code&gt;. Tudo o que essas flags fazem é informar o estado dos resultados que estamos tentando carregar. Veja como sempre é necessário resetar estes valores pra não acontecer de termos a informação de erro enquanto carregamos algo ao mesmo tempo. Nada impede isso de realmente acontecer...&lt;/p&gt;
+&lt;p&gt;Podemos resolver isto com custom types que representam um estado dos resultados por vez. Não é possível termos a situação &lt;code&gt;Loading&lt;/code&gt; e &lt;code&gt;Error&lt;/code&gt; ao mesmo tempo, assim temos certeza que nossa view sempre irá renderizar a coisa certa.&lt;/p&gt;
+&lt;h2 id=&quot;decodificacao-de-json&quot;&gt;Decodificação de JSON&lt;/h2&gt;
+&lt;p&gt;A gente tem um bug nessa app. O título ou autor de uma história podem ter um valor &lt;code&gt;null&lt;/code&gt; vindo da chamada da API. Se eu abrir as apps React ou Ember e procurar por algo como &quot;elmish&quot; por exemplo, você vai ver algumas linhas esquisitas. Isso acontece porque JavaScript não vai te impedir de acessar dados que não existem em um objeto, renderizando uma lista confusa e pouco informativa de... coisas.&lt;/p&gt;
+&lt;p&gt;Isso não pode acontecer com Elm. Além do fato de termos usados tipos alias para informar o compilador sobre a forma das nossas estruturas, quando recebemos dados do mundo exterior ele precisa passar por um processo de decodificação e este processo pode ser bem sucedido ou não: Elm nos força a lidar com ambas as situações ou nosso programa não compila. Procure por &quot;elmish&quot; na versão Elm e você verá a mensagem &quot;Something went wrong...&quot; (Algo de errado aconteceu...). Isto acontece porque nosso decoder só decodifica strings para a chave &lt;code&gt;title&lt;/code&gt; e se temos um &lt;code&gt;null&lt;/code&gt; do lado do JSON, ele não consegue decodificar.&lt;/p&gt;
+&lt;p&gt;Nós poderíamos então atualizar nosso decodificador para lidar com estas situações, talvez fazendo o &lt;code&gt;title&lt;/code&gt; ser um &lt;code&gt;Maybe String&lt;/code&gt;, e isto nos forçaria a lidar com o fato de que &lt;code&gt;title&lt;/code&gt; pode ser tanto &lt;code&gt;Just ...&lt;/code&gt; quando &lt;code&gt;Nothing&lt;/code&gt; em nossa função de &lt;code&gt;view&lt;/code&gt;. Nunca seríamos capazes de reproduzir as linhas confusas e bobas que temos quando usamos &quot;apenas&quot; Javascript.&lt;/p&gt;
+&lt;h2 id=&quot;uma-abordagem-simples&quot;&gt;Uma abordagem simples&lt;/h2&gt;
+&lt;p&gt;Hooks, components, tracked properties, actions, etc... Aplicações do mundo JS podem ter muitos conceitos que requerem tempo para aprender e dominar. Por outro lado, Elm é super simples. Apesar da sua sintaxe esquisita, se você nunca lidou com algo parecidoa antes, Elm introduz pouquíssimos conceitos: tudo é função, e a forma como a sua aplicação funciona é através de iterações da TEA, só isso.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Eu sinto que estou sendo superficial em comparação ao artigo tão bem informado e bem escrito no qual este foi baseado, mas eu espero ter tido algum sucesso em mostrar como Elm solucionaria problemas similares apontando para as coisas animadoras que a linguagem traz à mesa.&lt;/p&gt;
+&lt;p&gt;O que eu estou esquecendo da minha lista de aprendizados? Existe algum lugar onde as soluções React/Ember sejam melhores? Por favor, mande seus comentários. Até breve!&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Elixir para desenvolvedores PHP - Paradigma de programação</title>
+        <published>2019-10-01T00:00:00+00:00</published>
+        <updated>2019-10-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Éber Freitas Dias</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="http://www.eberfdias.com/blog/elixir-para-desenvolvedores-php-parte-i/"/>
+        <id>http://www.eberfdias.com/blog/elixir-para-desenvolvedores-php-parte-i/</id>
+        
+        <content type="html" xml:base="http://www.eberfdias.com/blog/elixir-para-desenvolvedores-php-parte-i/">&lt;p&gt;Quando quero aprender algo novo tento achar algum material comparando o que quero aprender com algo que eu já conheça. Assim posso medir os pros e contras e decidir se devo investir meu tempo nisso.&lt;/p&gt;
+&lt;p&gt;Eu venho do mundo do PHP e me apaixonei por Elixir então minha ideia aqui é comparar alguns aspectos destas linguagens e mostrar como elas são diferentes (ou similares) e talvez te ajudar a tomar a decisão de aprender mais sobre ela. Espero te mostrar que Elixir é uma linguagem divertida de se trabalhar!&lt;/p&gt;
+&lt;p&gt;Aliás, sou iniciante no mundo Elixir. Esta é a perspectiva de alguém escrevendo enquanto aprende a linguagem então leve isto em consideração.&lt;/p&gt;
+&lt;h2 id=&quot;elixir-e-uma-linguagem-funcional&quot;&gt;Elixir é uma linguagem funcional&lt;/h2&gt;
+&lt;p&gt;A primeira grande diferença entre PHP e Elixir é que Elixir é uma linguagem funcional pura. PHP, no entanto, é uma linguagem multi-paradigma, onde você pode resolver problemas usando diferentes paradigmas embora POO (programação orientada a objetos) seja bem dominante hoje em dia.&lt;/p&gt;
+&lt;p&gt;E o que FP (functional programming ou programação funcional) significa? A teoria pode ficar bem pesada e talvez você queira ler o artigo na &lt;a rel=&quot;external&quot; href=&quot;https://en.wikipedia.org/wiki/Functional_programming&quot;&gt;Wikipedia&lt;/a&gt; para uma descrição mais elaborada, mas em resumo e para os propósitos desta comparação, significa que &lt;strong&gt;não existem objetos&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Um objeto em POO é (além de outras coisas) quando você junta dados e funcionalidades: no mesmo objeto você tem o estado e os métodos para afetar este estado.&lt;/p&gt;
+&lt;p&gt;Mas em FP estas coisas são separadas e tudo o que você tem são funções que manipulam dados. Vamos dar uma olhada em como isso se parece:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;php&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;&amp;lt;?&lt;/span&gt;&lt;span style=&quot;color: #CB4B16;&quot;&gt;php&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;class&lt;/span&gt;&lt;span style=&quot;color: #CB4B16;&quot;&gt; User&lt;/span&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt; extends&lt;/span&gt;&lt;span style=&quot;color: #6C71C4;&quot;&gt; DataLayer&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;{&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;  private&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; $&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;name&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;  private&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; $&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;email&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;  public function&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; __construct&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;string $&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;name&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; string $&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;email&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;  {&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;    $&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;this&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;-&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;name&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; = $&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;name&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;    $&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;this&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;-&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;email&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; = $&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;email&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;  }&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;$&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;user&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span style=&quot;color: #CB4B16;&quot;&gt; new&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; User&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt;&amp;#39;John Doe&amp;#39;&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;#39;john.doe@example.com&amp;#39;&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;$&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;user&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;-&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;save&lt;/span&gt;&lt;span&gt;();&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;O equivalente em Elixir do código anterior seria algo mais ou menos assim:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;elixir&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;defmodule&lt;/span&gt;&lt;span style=&quot;color: #CB4B16;&quot;&gt; User&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; do&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;  defstruct&lt;/span&gt;&lt;span style=&quot;color: #CB4B16;&quot;&gt; name:&lt;/span&gt;&lt;span style=&quot;color: #B58900;&quot;&gt; nil&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #CB4B16;&quot;&gt; email:&lt;/span&gt;&lt;span style=&quot;color: #B58900;&quot;&gt; nil&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;  def&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; save&lt;/span&gt;&lt;span&gt;(%&lt;/span&gt;&lt;span style=&quot;color: #CB4B16;&quot;&gt;User&lt;/span&gt;&lt;span&gt;{}&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; user)&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; do&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #CB4B16;&quot;&gt;    Repo&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;insert&lt;/span&gt;&lt;span&gt;(user)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;  end&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;end&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;%&lt;/span&gt;&lt;span style=&quot;color: #CB4B16;&quot;&gt;User&lt;/span&gt;&lt;span&gt;{&lt;/span&gt;&lt;span style=&quot;color: #CB4B16;&quot;&gt;name:&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;John Doe&amp;quot;&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #CB4B16;&quot;&gt; email:&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;quot;john.doe@example.com&amp;quot;&lt;/span&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;|&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #CB4B16;&quot;&gt; User&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;save&lt;/span&gt;&lt;span&gt;()&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Existe muita coisa acontecendo aqui. A sintaxe é um pouco alien se comparada à do PHP. Sem colchetes, e o que é aquela atribuição na definição da função? Bem, chegaremos lá mas só pra esclarecer, aquilo &lt;strong&gt;não é&lt;/strong&gt; uma atribuição.&lt;/p&gt;
+&lt;p&gt;O que fizemos aqui foi criar uma &lt;code&gt;struct&lt;/code&gt; que é um &lt;code&gt;map&lt;/code&gt; glorificado. Um &lt;code&gt;map&lt;/code&gt; é similar a um array associativo em PHP onde você tem chaves e valores. A diferença entre um &lt;code&gt;map&lt;/code&gt; e uma &lt;code&gt;struct&lt;/code&gt; é que com a &lt;code&gt;struct&lt;/code&gt; você pode estruturar como seus dados devem se parecer, definindo chaves específicas e até mesmo valores padrão (você pode estar pensando agora &quot;uhm, isso parece um objeto&quot; mas &lt;strong&gt;não é&lt;/strong&gt;, são apenas dados).&lt;/p&gt;
+&lt;p&gt;Outra coisa que você deve ter percebido é que não temos nenhum tipo de herança. No código PHP fica pressuposto que o método &lt;code&gt;save&lt;/code&gt; vem da classe &lt;code&gt;DataLayer&lt;/code&gt; da qual a nossa classe &lt;code&gt;User&lt;/code&gt; extende mas no código Elixir a função &lt;code&gt;save&lt;/code&gt; está apenas chamando uma outra função de um outro módulo (&lt;code&gt;Repo&lt;/code&gt; neste caso) para persistir os dados no nosso banco.&lt;/p&gt;
+&lt;p&gt;Em FP você tem dados e funções por todos os lados e seu trabalho é &lt;strong&gt;compor&lt;/strong&gt; estas coisas para criar outras coisas maiores que também podem compor outras coisas.&lt;/p&gt;
+&lt;h2 id=&quot;mas-php-tambem-tem-funcoes&quot;&gt;Mas PHP também tem funções...&lt;/h2&gt;
+&lt;p&gt;O código Elixir também poderia ser traduzido para PHP mais ou menos assim:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;php&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;&amp;lt;?&lt;/span&gt;&lt;span style=&quot;color: #CB4B16;&quot;&gt;php&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #586E75;font-weight: bold;&quot;&gt;function&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt; save&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;array $&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;user&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;: bool&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;{&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;  DataLayer::&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;persist&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;$&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;user&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #859900;&quot;&gt;$&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;user&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&lt;/span&gt;&lt;span&gt; [&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt;&amp;#39;name&amp;#39;&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;#39;John Doe&amp;#39;&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;#39;email&amp;#39;&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt; =&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #2AA198;&quot;&gt; &amp;#39;john.doe@example.com&amp;#39;&lt;/span&gt;&lt;span&gt;];&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;save&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span style=&quot;color: #859900;&quot;&gt;$&lt;/span&gt;&lt;span style=&quot;color: #268BD2;&quot;&gt;user&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Então PHP pode ser funcional certo? Bom, certo... Eu acho? Como disse no início, Elixir é uma linguagem funcional &lt;strong&gt;pura&lt;/strong&gt;. Isso siginifica que não existem &quot;atalhos&quot; pra fora deste mundo quando usamos Elixir.&lt;/p&gt;
+&lt;p&gt;Em PHP você pode desenvolver usando um &quot;estilo funcional&quot; mas nunca será funcional de verdade. Você pode ficar &quot;preguiçoso&quot; e apenas tirar vantagem da natureza multi-paradigma da linguagem para resolver alguns problemas e, na realidade, seria melhor assim pois PHP não é uma linguagem funcional.&lt;/p&gt;
+&lt;p&gt;E FP não se caracteriza apenas pela ausência de objetos. Se você teve a curiosidade de ler aquele artigo da Wikipedia viu que este paradigma inclui outras coisas como:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Funções de primeira classe&lt;/li&gt;
+&lt;li&gt;Funções totais&lt;/li&gt;
+&lt;li&gt;Funções puras&lt;/li&gt;
+&lt;li&gt;Imutabilidade&lt;/li&gt;
+&lt;li&gt;Recursão&lt;/li&gt;
+&lt;li&gt;Uso pesado de &lt;del&gt;drogas&lt;/del&gt; teorias matemáticas&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;E muitas outras coisas...&lt;/p&gt;
+&lt;p&gt;Algumas destas coisas podem até aparecer em PHP. Funções de primeira classe entraram na linguagem com closures na versão 5.3. Outras você definitivamente não terá como &lt;strong&gt;imutabilidade&lt;/strong&gt; que é um aspecto gigantesco de FP.&lt;/p&gt;
+&lt;h2 id=&quot;e-como-isto-e-melhor&quot;&gt;E como isto é melhor?&lt;/h2&gt;
+&lt;p&gt;Agora você já tem alguma ideia do que é FP e como ela se difere de POO mas ela é melhor? Sim e não. Algumas pessoas vão dizer que cada paradigma tem seu lugar no mundo e estão tentando resolver problemas diferentes, mas no final das contas, FP oferece uma forma diferente de se olhar para programação.&lt;/p&gt;
+&lt;p&gt;Ao invés de pensar em objetos, seus atributos e métodos, você pensa apenas em dados e em como transformá-los com funções. É uma perspectiva mais simples mas muito poderosa.&lt;/p&gt;
+&lt;p&gt;Sem fortes padrões e consistência, programas OO podem rapidamente se tornar insustentáveis. Com FP você pode evitar muitas destas armadilhas escrevendo um código mais simples, que é mais fácil de escrever e refatorar. Não me entanda mal, você ainda pode estragar tudo usando FP mas alguns dos problemas mais comuns na arquitetura de programas com OO simplesmente não existem em FP.&lt;/p&gt;
+&lt;p&gt;Existem inúmeros artigos por aí que vão te mostrar como FP pode ser um paradigma forte e eu sugiro que você dê uma olhada. Sei que existem muitas pontas soltas neste artigo mas eu estou apenas tentando fazer uma intrudução interessante. A ideia é mergulhar mais fundo em alguns destes conceitos em artigos futuros.&lt;/p&gt;
+&lt;p&gt;Me avise se você estiver interessado em algum assunto específico. Eu posso falar sobre ele num próximo artigo.&lt;/p&gt;
+&lt;p&gt;Obrigado pela leitura!&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Stripe</title>
+        <published>2013-05-17T00:00:00+00:00</published>
+        <updated>2013-05-17T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Éber Freitas Dias</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="http://www.eberfdias.com/blog/stripe/"/>
+        <id>http://www.eberfdias.com/blog/stripe/</id>
+        
+        <content type="html" xml:base="http://www.eberfdias.com/blog/stripe/">&lt;p&gt;Isso já faz muito tempo, quase um ano e meio, mas eu me lembrei desse episódio hoje e quis contar aqui, porque foi muito legal.&lt;/p&gt;
+&lt;p&gt;Na época, o serviço &lt;a rel=&quot;external&quot; href=&quot;https://stripe.com/&quot;&gt;Stripe&lt;/a&gt;, uma solução de pagamentos para desenvolvedores, tinha sido lançado a pouco tempo.  Na hora eu fiquei sedento por um negócio assim funcionando no Brasil.  Aí eu resolvi mandar um e-mail pra eles.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Subject: Please, come to Brazil! I&#39;m beggin&#39; you!&lt;/p&gt;
+&lt;p&gt;Please, I&#39;m literally begging!&lt;/p&gt;
+&lt;p&gt;--
+Éber Freitas Dias&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Junto à mensagem eu mandei essa foto...&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/imgs/2013-05-17-stripe/help.jpg&quot; alt=&quot;Stripe&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;Mal sabia eu que pouquíssimo tempo depois de ter mandado a mensagem eles se responderiam.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Subject: Re: Please, come to Brazil! I&#39;m beggin&#39; you!&lt;/p&gt;
+&lt;p&gt;Hi Eber,&lt;/p&gt;
+&lt;p&gt;We&#39;re working on it!&lt;/p&gt;
+&lt;p&gt;Best,
+Patrick&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Junto com esta foto...&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/imgs/2013-05-17-stripe/stripe.jpg&quot; alt=&quot;Stripe&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;Algumas coisas legais nessa história:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Eles me responderam no mesmo dia, isso foi demais;&lt;/li&gt;
+&lt;li&gt;O próprio fundador do Stripe me respondeu, o que também foi bem legal;&lt;/li&gt;
+&lt;li&gt;A foto no e-mail foi a cereja no bolo. Dei muita risada quando vi.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Mesmo sem os caras oferecerem o serviço aqui no Brasil, eu já tive uma boa experiência com eles. Isso diz alguma coisa a respeito da empresa. É claro que na época eles eram bem menores e talvez tenham se surpreendido com a minha mensagem+foto. Talvez hoje a resposta não seria exatamente assim, mas quero acreditar que seria bem similar.&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Experimentando o DuckDuckGo</title>
+        <published>2012-02-18T00:00:00+00:00</published>
+        <updated>2012-02-18T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Éber Freitas Dias</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="http://www.eberfdias.com/blog/experimentando-o-duckduckgo/"/>
+        <id>http://www.eberfdias.com/blog/experimentando-o-duckduckgo/</id>
+        
+        <content type="html" xml:base="http://www.eberfdias.com/blog/experimentando-o-duckduckgo/">&lt;p&gt;No início desta semana troquei o mecânismo de busca padrão no meu navegador para o &lt;strong&gt;&lt;a rel=&quot;external&quot; href=&quot;https://duckduckgo.com/&quot;&gt;DuckDuckGo&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Pra quem não sabe, o &lt;strong&gt;DDG&lt;/strong&gt; (DuckDuckGo) é um novo mecânismo de busca que se preocupa com minha privacidade. Toda a história é muito longa, mas basicamente, quando você usa o DDG, ninguém (nem eles mesmos) sabe pelo que você buscou e os sites pra onde você vai a partir dele também não conseguem visualizar de onde você veio. &lt;a rel=&quot;external&quot; href=&quot;http://donttrack.us/&quot;&gt;Neste site&lt;/a&gt; eles explicam tudo isso muito direitinho.&lt;/p&gt;
+&lt;p&gt;Outra coisa diferente que eles fazem é não personalizar os resultados de acordo com seus históricos de busca ou vida na internet, coisa que o Google anda fazendo com muita frequência (explicado muito bem &lt;a rel=&quot;external&quot; href=&quot;http://dontbubble.us/&quot;&gt;aqui&lt;/a&gt;) e que eu, particularmente, não gosto.&lt;/p&gt;
+&lt;p&gt;É claro que por ser um mecânismo novo e (ainda) pequeno ele não é tão poderoso quanto o Google, mas aos poucos você aprende a utilizá-lo com tanta eficiência quanto.&lt;/p&gt;
+&lt;p&gt;Outra grande facilidade do DDG são os !Bangs. É basicamente um atalho para você realizar buscas em quaisquer outros sites, inclusive Google ou Bing, então é bem fácil, caso eu não encontre nenhum resultado satisfatório no DDG, fazer a mesma busca no Google, ex.: &quot;!g meu termo de busca&quot;. Você também pode buscar diretamente pelo Google Images (!gi), Amazon (!a), GitHub (!gh) e até algumas outras coisas mais nerds como !php, !mysql e etc. Para ter uma idéia total de todos os !Bangs disponíveis é só ver &lt;a rel=&quot;external&quot; href=&quot;https://duckduckgo.com/bang.html&quot;&gt;este link&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Enfim, estes são só alguns dos recursos legais do DDG. Existem muitos outros, todos muito legais e divertidos. Com tantas facilidades dentro de uma ferramenta só, acho que não vou sentir tanta falta de ter o Google como mecânismo padrão, já que posso usá-lo de forma até mais segura via DDG.&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Meu ambiente de trabalho</title>
+        <published>2011-07-01T00:00:00+00:00</published>
+        <updated>2011-07-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Éber Freitas Dias</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="http://www.eberfdias.com/blog/meu-ambiente-de-trabalho/"/>
+        <id>http://www.eberfdias.com/blog/meu-ambiente-de-trabalho/</id>
+        
+        <content type="html" xml:base="http://www.eberfdias.com/blog/meu-ambiente-de-trabalho/">&lt;p&gt;Por um tempo eu fiquei usando Linux como meu sistema operacional. Sem dual boot nem nada, só Linux (Ubuntu). Depois de passar um bom tempo usando descobri que, por mais que eu adore o Linux e suas ferramentas, ele só brilha mesmo na linha de comando. Linux para desktop ainda está longe de ser ideal e eu me vi sentindo saudades do Windows, principalmente depois de ter experimentado o Win7, que está excelente.&lt;/p&gt;
+&lt;p&gt;Tomei a dura decisão de que eu devia voltar para o Windows, mas agora existia um problema. Todo o meu ambiente de trabalho estava focado no Linux e eu precisava arranjar um jeito de conseguir trabalhar com as duas plataformas em conjunto.  Entrei no Forrst e perguntei se era possível criar uma VM e trabalhar nela com as aplicações que eu precisava mas realizar toda a interface através do Windows.  Foi aí que alguém me sugeriu o &lt;a rel=&quot;external&quot; href=&quot;http://vagrantup.com/&quot;&gt;Vagrant&lt;/a&gt;!&lt;/p&gt;
+&lt;p&gt;De cara eu me apaixonei pelo Vagrant. Achei a idéia sensacional. Basicamente ela é uma ferramenta de linha de comando que te permite configurar maquinas virtuais com extrema facilidade e usá-las para desenvolver dentro do seu sistema operacional de escolha. Pode ser Windows, OS X, o próprio linux, o que for, bastando ser possivel instalar Ruby e VirtualBox. O legal é que eu poderia reproduzir o servidor virtual que eu realmente vou usar em produção no meu ambiente de desenvolvimento e trabalhar sem me preocupar em adequar os ambientes. O Vagrant me permitia configurar uma pasta local a ser compartilhada na VM e eu poderia fazer todo o desenvolvimento a partir do próprio Windows.&lt;/p&gt;
+&lt;p&gt;O Vagrant é ótimo! Ainda mais se você aprender a usar &lt;a rel=&quot;external&quot; href=&quot;http://www.puppetlabs.com/puppet/introduction/&quot;&gt;Puppet&lt;/a&gt; ou &lt;a rel=&quot;external&quot; href=&quot;http://www.opscode.com/chef/&quot;&gt;Chef&lt;/a&gt; para gerenciar as dependências dos pacotes utilizados na máquina, mas existiam alguns problemas que eu não conseguia resolver. O principal &quot;problema&quot; é que o servidor tinha que usar a porta 8080, ou qualquer outra porta acima de 1024 (acho que é isso), por alguma limitação de não sei o que. Isso acabava me atrapalhando um bocado na hora de trabalhar com URLs a partir do meu próprio sistema operacional uma vez que o meu framework às vezes não levava isso em consideração.&lt;/p&gt;
+&lt;p&gt;Eu tentei então montar meu próprio Vagrant. Criei uma nova VM no VirtualBox com uma imagem do Ubuntu Server Edition configurando a rede para funcionar em modo bridge. Depois disso editei o arquivo &lt;strong&gt;/etc/network/interfaces&lt;/strong&gt; de forma que ele ficasse com o seguinte conteúdo:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;# This file describes the network interfaces available on your system&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;# and how to activate them. For more information, see interfaces(5).&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;# The loopback network interface&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;auto lo&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;iface lo inet loopback&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;# The primary network interface&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;auto eth0&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;# iface eth0 inet dhcp&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;iface eth0 inet static&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    address 192.168.1.200&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    netmask 255.255.255.0&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    network 192.168.1.1&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    broadcast 192.168.1.255&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    gateway 192.168.1.1&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Ao reiniciar a VM agora ela tinha um IP local fixo na minha rede: 192.168.1.200.&lt;/p&gt;
+&lt;p&gt;Depois eu criei uma pasta compartilhada no VirtualBox e instalei os Add-ons do VirtualBox na VM para poder usar a nova pasta. Criei um arquivo chamado &lt;strong&gt;./mount&lt;/strong&gt; com alguns comandos que me ajudavam a montar e remontar a pasta quando precisasse. O conteúdo do arquivo é o seguinte:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;#!/bin/bash&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;sudo umount /home/eber/mnt&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;sudo mount -t vboxsf folder /home/eber/mnt&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Eu desmonto a pasta antes de montar porque por algum motivo bizarro, os arquivos estáticos (js, css e etc) quebram quando eu atualizo seus conteúdos mas não dou um refresh na pasta montada. Assim fica fácil fazer o refresh sempre que for preciso.&lt;/p&gt;
+&lt;p&gt;Em seguida eu precisava tornar simples iniciar e finalizar a máquina virtual no Windows. Eu dei uma olhada no codigo do Vagrant e perguntei por aí e consegui fazer dois arquivinhos que me ajudam nisso. Um deles é o &lt;strong&gt;start.bat&lt;/strong&gt;:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;&amp;quot;c:\Program Files\Oracle\VirtualBox\VBoxManage.exe&amp;quot; startvm Ubuntu --type headless&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;E o outro é o &lt;strong&gt;stop.bat&lt;/strong&gt;:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;&amp;quot;c:\Program Files\Oracle\VirtualBox\VBoxManage.exe&amp;quot; controlvm Ubuntu poweroff&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;A máquina é iniciada com o tipo headless, ou seja, roda &quot;em background&quot; (embora uma janela do CMD do Windows fique aberta, o que não é tão background assim).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;[EDIT 08/08/2011]&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;O único problema de usar o método acima é que, na verdade, o processo da VM não é realmente &lt;em&gt;headless&lt;/em&gt; no Windows, já uma janela da linha de comando fica aberta. Eu procurei por alternativas e achei um &lt;a rel=&quot;external&quot; href=&quot;http://vbox.innotek.de/ticket/3549&quot;&gt;ticket&lt;/a&gt; no tracker do VBox falando exatamente sobre isso. Depois de ler tudo, existia a sugestão de usar um VBS (Visual Basic Script) pra abrir a VM. Aí vai:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;Set objShell = WScript.CreateObject(&amp;quot;WScript.Shell&amp;quot;)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;objShell.Run &amp;quot;&amp;quot;&amp;quot;C:\Program Files\Oracle\VirtualBox\VBoxHeadless.exe&amp;quot;&amp;quot; --startvm Ubuntu --vrdp=off&amp;quot;, 0&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Se o nome de sua VM for composto, tipo &quot;Ubuntu Server&quot; você só precisa colocar o nome entre duas aspas:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #657B83; background-color: #FDF6E3;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;Set objShell = WScript.CreateObject(&amp;quot;WScript.Shell&amp;quot;)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;objShell.Run &amp;quot;&amp;quot;&amp;quot;C:\Program Files\Oracle\VirtualBox\VBoxHeadless.exe&amp;quot;&amp;quot; --startvm &amp;quot;&amp;quot;Ubuntu Server&amp;quot;&amp;quot; --vrdp=off&amp;quot;, 0&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;O que o script faz realmente eu não sei, porque não entendo nada de VBS, mas funciona :)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;[/EDIT]&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Pronto! Agora eu consegui ter um ambiente de trabalho muito similar ao que eu tenho em produção e poderia usar o servidor web na porta 80 sem problemas. Tudo o que eu fiz depois disso foi configurar um acesso via SSH usando o Putty e adicionar entradas no arquivo &lt;strong&gt;c:\Windows\System32\Drivers\etc\hosts&lt;/strong&gt; apontando para o IP da máquina virtual. Como o IP é fixo, fica fácil manter a relação.&lt;/p&gt;
+&lt;p&gt;Parece que é muito mais trabalho que usar Vagrant e não têm os benefícios de redistribuição que o Vagrant tem, por isso dependendo da forma como você trabalha, usar Vagrant é muito melhor e mais prático. Mas foi divertido configurar este ambiente e tem funcionado perfeitamente pra mim desde então.&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>De volta ao cliente web do Google Mail</title>
+        <published>2011-06-30T00:00:00+00:00</published>
+        <updated>2011-06-30T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Éber Freitas Dias</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="http://www.eberfdias.com/blog/de-volta-ao-cliente-web-do-google-mail/"/>
+        <id>http://www.eberfdias.com/blog/de-volta-ao-cliente-web-do-google-mail/</id>
+        
+        <content type="html" xml:base="http://www.eberfdias.com/blog/de-volta-ao-cliente-web-do-google-mail/">&lt;p&gt;A algum tempo atras o Google começou a tratar as contas do Google Apps como uma conta comum de forma que não era possível estar logado no meu e-mail @gmail.com e numa conta do Apps ao mesmo tempo.&lt;/p&gt;
+&lt;p&gt;No começo isso foi bem ruim. Eu já estava acostumado a deixar várias abas abertas no meu browser com as caixas de e-mail que eu usava, mas agora isso não seria possível. Eu comecei então a procurar um cliente desktop de e-mails legal, que pudesse substituir o cliente web do Google, tarefa difícil.&lt;/p&gt;
+&lt;p&gt;Depois de muito caçar eu achei o Postbox, um ótimo cliente de e-mail baseado no Thunderbird. O problema é que, aparentemente, nenhum cliente de e-mails consegue superar o cliente web do Google. Eu descobri hoje que dá pra você; fazer login em mais de uma conta do Google, o que me deixa estar, ao mesmo tempo, conectado a diversas caixas de e-mail  diferentes.&lt;/p&gt;
+&lt;p&gt;Só procurei descobrir isso porque eu realmente queria voltar a usar o cliente do Google. O Postbox é bom, mas ficou faltando algumas coisas:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;O Postbox organiza as mensagens em conversas, mas não mostra as mensagens que você enviou, só as que a outra pessoa mandou. Isso é muito chato quando você tenta acompanhar uma conversa de verdade.&lt;/li&gt;
+&lt;li&gt;O Postbox não consegue trabalhar direito com e-mails encaminhados ou colocando as mensagens antigas como citações. Ele peca um pouco por tentar fazer demais (colocar avatar dos participantes na conversa, estilizar a citação do e-mail sendo respondido e etc.).&lt;/li&gt;
+&lt;li&gt;Não é tão fácil organizar as mensagens em labels (no caso, pastas) e os filtros fazem muita falta.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Bom, devem existir dezenas de outros motivos, mas eu estou feliz que agora posso voltar a usar o cliente de e-mails do Google. Se você quiser saber como usar multiplas contas no mesmo browser, o Google tem um artigo &lt;a rel=&quot;external&quot; href=&quot;http://www.google.com/support/accounts/bin/answer.py?answer=181599&quot;&gt;aqui&lt;/a&gt;.&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Braintest</title>
+        <published>2007-10-21T00:00:00+00:00</published>
+        <updated>2007-10-21T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Éber Freitas Dias</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="http://www.eberfdias.com/blog/braintest/"/>
+        <id>http://www.eberfdias.com/blog/braintest/</id>
+        
+        <content type="html" xml:base="http://www.eberfdias.com/blog/braintest/">&lt;p&gt;Vi &lt;a rel=&quot;external&quot; href=&quot;http://mindmedia.com/braintest.html&quot;&gt;este teste&lt;/a&gt; no blog do &lt;a rel=&quot;external&quot; href=&quot;http://anderson.the-silvas.com/&quot;&gt;Anderson&lt;/a&gt; e resolvi fazer. Olha o meu resultado:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Eber, you are somewhat left-hemisphere dominant and show a preference for
+visual learning, although not extreme in either characteristic. You probably
+tend to do most things in moderation, but not always. Your left-hemisphere
+dominance implies that your learning style is organized and structured, detail
+oriented and logical. Your visual preference, though, has you seeking
+stimulation and multiple data. Such an outlook can overwhelm structure and
+logic and create an almost continuous state of uncertainty and agitation. You
+may well suffer a feeling of continually trying to &quot;catch up&quot; with yourself.
+Your tendency to be organized and logical and attend to details is reasonably
+well-established which should afford you success regardless of your chosen
+field of endeavor. You can &quot;size up&quot; situations and take in information
+rapidly. However, you must then subject that data to being classified and
+organized which causes you to &quot;lose touch&quot; with the immediacy of the problem.
+Your logical and methodical nature hamper you in this regard though in the
+long run it may work to your advantage since you &quot;learn from experience&quot; and
+can go through the process more rapidly on subsequent occasions. You remain
+predominantly functional in your orientation and practical. Abstraction and
+theory are secondary to application. In keeping with this, you focus on
+details until they manifest themselves in a unique pattern and only then work
+with the &quot;larger whole.&quot;  With regards to your career choices, you have a
+mentality that would be good as a scientist, coach, athlete, design
+consultant, or an engineering technician. You can &quot;see where you want to go&quot;
+and even be able to &quot;tell yourself,&quot; but find that you are &quot;fighting yourself&quot;
+at the darndest times.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;As porcentagens foram as seguintes:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auditory : 27%&lt;/p&gt;
+&lt;p&gt;Visual : 72%&lt;/p&gt;
+&lt;p&gt;Left : 68%&lt;/p&gt;
+&lt;p&gt;Right : 31%&lt;/p&gt;
+&lt;/blockquote&gt;
+</content>
+        
+    </entry>
+</feed>
